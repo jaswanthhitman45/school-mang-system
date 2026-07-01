@@ -1,0 +1,32 @@
+/* ─── TeacherStudents.css ────────────────────────────────────────────────────
+   Class roster table for the Teacher portal.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Attendance percentage badge ──────────────────────────────────────────── */
+.attendance-pct-high {
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.attendance-pct-low {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+/* ── Roster card wrapper ──────────────────────────────────────────────────── */
+.roster-section {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f1f5f9;
+  padding: 22px;
+}

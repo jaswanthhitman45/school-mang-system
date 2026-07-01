@@ -1,0 +1,78 @@
+/* ─── AdminFeedbacks.css ─────────────────────────────────────────────────────
+   Parent feedback thread viewer and reply chat panel for the Admin portal.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Feedback chat panel ──────────────────────────────────────────────────── */
+.feedback-chat-panel {
+  margin-top: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  animation: panel-slide-down 0.25s ease;
+}
+
+@keyframes panel-slide-down {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Message thread ───────────────────────────────────────────────────────── */
+.feedback-chat-thread {
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* ── Message compose ──────────────────────────────────────────────────────── */
+.feedback-chat-compose {
+  display: flex;
+  gap: 8px;
+}
+
+.feedback-chat-compose .form-input {
+  flex: 1;
+}
+
+/* ── Chat bubble – admin (right, blue) ────────────────────────────────────── */
+.chat-bubble-admin {
+  align-self: flex-end;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 12px 12px 0 12px;
+  max-width: 80%;
+  font-size: 13px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Chat bubble – parent (left, white) ───────────────────────────────────── */
+.chat-bubble-parent {
+  align-self: flex-start;
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+  padding: 10px 14px;
+  border-radius: 12px 12px 12px 0;
+  max-width: 80%;
+  font-size: 13px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.chat-bubble-time {
+  font-size: 10px;
+  color: #94a3b8;
+  display: block;
+  margin-top: 4px;
+}
+
+.chat-bubble-admin .chat-bubble-time {
+  color: #bfdbfe;
+}

@@ -1,0 +1,111 @@
+/* ─── LoginPage.css ──────────────────────────────────────────────────────────
+   Full-page login screen with role selection and credential form.
+   Covers: page background, card, logo, buttons, divider, welcome banner.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Page wrapper ─────────────────────────────────────────────────────────── */
+.login-page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 50%, #fdf4ff 100%);
+  padding: 24px;
+}
+
+/* ── Card ─────────────────────────────────────────────────────────────────── */
+.login-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 20px 40px -8px rgba(99, 102, 241, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  animation: card-fade-in 0.4s ease;
+}
+
+@keyframes card-fade-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Logo area ────────────────────────────────────────────────────────────── */
+.login-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-logo-icon {
+  width: 52px;
+  height: 52px;
+  color: #6366f1;
+  filter: drop-shadow(0 4px 8px rgba(99, 102, 241, 0.25));
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* ── Divider ──────────────────────────────────────────────────────────────── */
+.login-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e2e8f0, transparent);
+}
+
+/* ── Welcome banner ───────────────────────────────────────────────────────── */
+.login-welcome-banner {
+  text-align: center;
+  width: 100%;
+}
+
+.login-welcome-en {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  letter-spacing: 0.01em;
+}
+
+/* ── Role-select buttons ──────────────────────────────────────────────────── */
+.login-iit-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background-color: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-iit-btn:hover {
+  border-color: #6366f1;
+  background-color: #ede9fe;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+}
+
+.login-iit-btn-en {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.login-iit-btn:hover .login-iit-btn-en {
+  color: #4f46e5;
+}

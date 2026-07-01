@@ -1,0 +1,94 @@
+/* ─── ParentPortal.css ───────────────────────────────────────────────────────
+   Parent portal shell layout: header, sidebar container, main content area.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Portal container ─────────────────────────────────────────────────────── */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f8fafc;
+  overflow: hidden;
+}
+
+/* ── Main layout (right of sidebar) ──────────────────────────────────────── */
+.main-layout {
+  flex-grow: 1;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ── Top header bar ───────────────────────────────────────────────────────── */
+.top-header {
+  height: 70px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  flex-shrink: 0;
+}
+
+/* ── Right side of header ─────────────────────────────────────────────────── */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+}
+
+/* ── User profile pill ────────────────────────────────────────────────────── */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.parent-user-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 6px 14px 6px 8px;
+  border-radius: 9999px;
+}
+
+.parent-user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6366f1;
+}
+
+.parent-user-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ── Content scroll area ──────────────────────────────────────────────────── */
+.content-area {
+  display: flex;
+  flex-grow: 1;
+  height: calc(100vh - 70px);
+  overflow-y: auto;
+  background-color: #fafbfc;
+}
+
+.dashboard-main-view {
+  flex-grow: 1;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}

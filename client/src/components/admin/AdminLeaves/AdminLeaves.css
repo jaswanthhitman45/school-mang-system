@@ -1,0 +1,88 @@
+/* ─── AdminLeaves.css ────────────────────────────────────────────────────────
+   Leave management table and chat thread panel for the Admin portal.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Leave status badges ──────────────────────────────────────────────────── */
+.leave-badge-pending  { background-color: #fef9c3; color: #854d0e;  font-weight: 700; }
+.leave-badge-approved { background-color: #dcfce7; color: #15803d;  font-weight: 700; }
+.leave-badge-rejected { background-color: #fee2e2; color: #b91c1c;  font-weight: 700; }
+
+/* ── Chat panel ───────────────────────────────────────────────────────────── */
+.leave-chat-panel {
+  margin-top: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  animation: panel-slide-down 0.25s ease;
+}
+
+@keyframes panel-slide-down {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Message thread ───────────────────────────────────────────────────────── */
+.leave-chat-thread {
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* ── Chat message compose row ─────────────────────────────────────────────── */
+.leave-chat-compose {
+  display: flex;
+  gap: 8px;
+}
+
+.leave-chat-compose .form-input {
+  flex: 1;
+}
+
+/* ── Action cells in table ────────────────────────────────────────────────── */
+.leave-action-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ── Approve / Reject quick buttons ───────────────────────────────────────── */
+.btn-approve {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1.5px solid #86efac;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-approve:hover {
+  background-color: #bbf7d0;
+}
+
+.btn-reject {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1.5px solid #fca5a5;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-reject:hover {
+  background-color: #fecaca;
+}

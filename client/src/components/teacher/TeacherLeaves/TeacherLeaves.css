@@ -1,0 +1,71 @@
+/* ─── TeacherLeaves.css ──────────────────────────────────────────────────────
+   Leave application form, history table, and admin chat panel.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Leave application textarea card ─────────────────────────────────────── */
+.leave-apply-card {
+  background-color: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.leave-apply-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+/* ── Leave status badges ──────────────────────────────────────────────────── */
+.leave-status-pending  { background-color: #fef9c3; color: #854d0e; }
+.leave-status-approved { background-color: #dcfce7; color: #15803d; }
+.leave-status-rejected { background-color: #fee2e2; color: #b91c1c; }
+
+.leave-status-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── Chat panel ───────────────────────────────────────────────────────────── */
+.teacher-chat-panel {
+  margin-top: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  animation: panel-in 0.25s ease;
+}
+
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.teacher-chat-thread {
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.teacher-chat-compose {
+  display: flex;
+  gap: 8px;
+}
+
+.teacher-chat-compose .form-input {
+  flex: 1;
+}

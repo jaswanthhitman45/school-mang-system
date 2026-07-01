@@ -1,0 +1,67 @@
+/* ─── ParentResults.css ──────────────────────────────────────────────────────
+   Exam result cards for Parent portal.
+──────────────────────────────────────────────────────────────────────────── */
+
+.exam-result-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f1f5f9;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.exam-result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.exam-result-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.exam-percentage-badge {
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.exam-percentage-badge.high   { background-color: #dcfce7; color: #15803d; }
+.exam-percentage-badge.medium { background-color: #fef9c3; color: #854d0e; }
+.exam-percentage-badge.low    { background-color: #fee2e2; color: #b91c1c; }
+
+.subject-score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f8fafc;
+  font-size: 14px;
+}
+
+.subject-score-row:last-child {
+  border-bottom: none;
+}
+
+.subject-score-name {
+  font-weight: 600;
+  color: #334155;
+}
+
+.subject-score-value {
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #64748b;
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f1f5f9;
+}

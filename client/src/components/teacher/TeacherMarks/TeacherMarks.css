@@ -1,0 +1,63 @@
+/* ─── TeacherMarks.css ───────────────────────────────────────────────────────
+   Three-step exam marks entry flow for the Teacher portal.
+   Step 1: exam list  →  Step 2: define subjects  →  Step 3: enter marks.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Step indicator strip ─────────────────────────────────────────────────── */
+.marks-step-bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.marks-step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #e0e7ff;
+  color: #6366f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.marks-step-dot.active {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.marks-step-line {
+  flex: 1;
+  height: 2px;
+  background-color: #e2e8f0;
+  border-radius: 2px;
+}
+
+/* ── Marks input cell ─────────────────────────────────────────────────────── */
+.marks-input {
+  max-width: 100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ── Subject definition rows ──────────────────────────────────────────────── */
+.subject-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* ── Summary: obtained / total display ────────────────────────────────────── */
+.marks-obtained {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.marks-na {
+  color: #94a3b8;
+  font-style: italic;
+  font-size: 13px;
+}

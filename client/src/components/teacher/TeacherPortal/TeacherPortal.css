@@ -1,0 +1,32 @@
+/* ─── TeacherPortal.css ──────────────────────────────────────────────────────
+   Shell layout for the Teacher portal: header, search, KPI cards.
+──────────────────────────────────────────────────────────────────────────── */
+
+/* ── Teacher KPI strip (2-col) ────────────────────────────────────────────── */
+.teacher-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* ── Teacher avatar (softer tint) ─────────────────────────────────────────── */
+.teacher-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fef9c3;
+}
+
+/* ── Class badge ──────────────────────────────────────────────────────────── */
+.class-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #ede9fe;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
